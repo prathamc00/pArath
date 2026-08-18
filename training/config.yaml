@@ -1,0 +1,12 @@
+experiment_name: baseline_efficientnet_b4
+data_root: /content/ffpp_frames
+train_split: /content/ffpp_splits/train.txt
+val_split: /content/ffpp_splits/val.txt
+output_dir: /content/drive/MyDrive/ffpp_runs/baseline_efficientnet_b4
+batch_size: 16
+epochs: 10
+learning_rate: 0.0001
+image_size: 380
+num_workers: 2
+seed: 42
+val_ratio: 0.2

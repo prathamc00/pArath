@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+torch
+torchvision
+torchaudio
+timm
+pillow
+tqdm
+pyyaml
+pydantic-settings
+opencv-python
+numpy
